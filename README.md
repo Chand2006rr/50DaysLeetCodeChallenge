@@ -27,6 +27,7 @@ focus on the path
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0645-set-mismatch) |
+| [0724-find-pivot-index](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0724-find-pivot-index) |
 | [0877-stone-game](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/1051-height-checker) |
@@ -342,6 +343,7 @@ focus on the path
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0238-product-of-array-except-self) |
+| [0724-find-pivot-index](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/1480-running-sum-of-1d-array) |
 | [3903-smallest-stable-index-i](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/3904-smallest-stable-index-ii) |
