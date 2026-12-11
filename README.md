@@ -105,6 +105,7 @@ focus on the path
 | ------- |
 | [0002-add-two-numbers](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0203-remove-linked-list-elements) |
@@ -324,6 +325,7 @@ focus on the path
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0203-remove-linked-list-elements) |
 | [0509-fibonacci-number](https://github.com/Chand2006rr/50DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
